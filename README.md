@@ -306,27 +306,27 @@ The following screenshots demonstrate the application's interface and functional
 
 ### Screenshot 1
 
-![Application Screenshot 1](public/1.png)
+![Application Screenshot 1](/public/screenshots/screenshot_1.png)
 
 ### Screenshot 2
 
-![Application Screenshot 2](public/2.png)
+![Application Screenshot 2](/public/screenshots/screenshot_2.png)
 
 ### Screenshot 3
 
-![Application Screenshot 3](public/3.png)
+![Application Screenshot 3](public/screenshots/screenshot_3.png)
 
 ### Screenshot 4
 
-![Application Screenshot 4](public/4.png)
+![Application Screenshot 4](public/screenshots/screenshot_4.png)
 
 ### Screenshot 5
 
-![Application Screenshot 5](public/5.png)
+![Application Screenshot 5](public/screenshots/screenshot_5.png)
 
 ### Screenshot 6
 
-![Application Screenshot 6](public/6.png)
+![Application Screenshot 6](public/screenshots/screenshot_6.png)
 
 ## Development Notes
 
