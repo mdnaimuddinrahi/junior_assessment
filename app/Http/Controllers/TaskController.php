@@ -32,6 +32,7 @@ class TaskController extends Controller
             ->get();
 
         return response()->json([
+            'code' => 200,
             'success' => true,
             'message' => 'Tasks retrieved successfully.',
             'data' => $tasks,
@@ -48,6 +49,7 @@ class TaskController extends Controller
         $task->load('category');
 
         return response()->json([
+            'code' => 201,
             'success' => true,
             'message' => 'Task created successfully.',
             'data' => $task,
@@ -66,6 +68,7 @@ class TaskController extends Controller
         $task->load('category');
 
         return response()->json([
+            'code' => 200,
             'success' => true,
             'message' => 'Task updated successfully.',
             'data' => $task,
@@ -80,6 +83,7 @@ class TaskController extends Controller
         $task->delete();
 
         return response()->json([
+            'code' => 200,
             'success' => true,
             'message' => 'Task deleted successfully.',
         ], 200);

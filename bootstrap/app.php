@@ -13,9 +13,22 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        
     })
     ->withExceptions(function (Exceptions $exceptions): void {
+         // Handle API resource and route not found errors
+         $exceptions->render(function (
+            \Symfony\Component\HttpKernel\Exception\NotFoundHttpException $exception,
+            \Illuminate\Http\Request $request
+        ) {
+            if ($request->is('api/*')) {
+                return response()->json([
+                    'success' => false,
+                    'message' => 'The requested resource was not found.',
+                    'data' => null,
+                ], 404);
+            }
+        });
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),
         );
